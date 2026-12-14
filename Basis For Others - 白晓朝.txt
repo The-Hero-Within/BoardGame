@@ -1,0 +1,167 @@
+Basis For Others: 白晓朝
+100 Dawns Dynasty (name is subject to change lol)
+
+Named after the wars bringing apon a new age and new ruler with each new game played
+
+
+
+Rules:
+Rules: 
+Capture the flag by surrounding it with at least 3 living pieces. 
+
+Place your flag on any square in the back 2 rows. (Testing this rule out to see how it goes)
+
+Each game you start with 10 points that must be spent or are removed from you upon games initiation.
+
+Take turns placing one piece on the board until points are depleted.
+
+Pieces may be placed on any spot in the back 2 rows
+
+White moves first
+
+Any pieces that die are permanently dead
+
+Start Game:
+
+White moves first
+
+Each turn you get 3 points. Points now carry over. 
+
+You may perform actions in any order but not simultaneously. Actions may be done multiple times in a turn. (Ex. You may "buy 1 troop" 3 times in one turn if you have the funds; but you may not "move a troop and attack an enemy troop" simultaneously)
+
+Each troop may perform their actions.
+
+Skunk Rule: If you have 12+ points worth of troops on the board more than your opponent, you make 1 point per turn instead of 3. This immediately reverts the turn you fall below this threshold. 
+
+Last Stand Rule: As long as you have one friendly unit in a tile adjacent to your flag your flag cannot be captured even if there are three enemy units surrounding it
+
+Actions:
+buy 1 troop
+Move a troop (troops cannot move or attack or turn the turn they are bought)
+Attack enemy troop
+Capture the flag
+End Turn
+
+Troops Cost:
+1pt - scout
+3pts - swordsmen
+5pts - archer
+6pts - cavalry
+6pts - shieldsmen
+9pts - canoneer
+
+Troop movement:
+Each troop can move 1 tile per turn
+Each troop can attack the same turn they move
+Each troop can face in any chosen direction, even after moving. You must face an opponents piece to attack and may not turn after an attack. 
+No movement may happen after an attack
+Troops may not occupy the same square as any other piece. 
+
+Troop abilities:
+
+Scout - Move 1 square. Attack in any direction, adjacent square.
+
+Swordsmen: only attacks one tile in any direction. Take 2 hits to kill. 
+
+Archer: shoots an arrow up to 2 tiles ahead of it (including diagonals).
+
+Cavalry: can move 2 tiles in any straight direction. May crash through shield units fronts if they move 2 tiles in a straight line.  Charges can only count as charges if they move 2 squares and only if the unit is directly in front, cannot be diagonal. If killed turns into a knight unit. 
+
+Knight: Cannot be purchased. Only summoned through the death of a Cavalry unit. Mad about the death of his horse. If he kills a unit, he can repeat his turn (gets another square to move and can attack again). 
+
+Shieldsmen: blocks all incoming damage for himself from the front 3 tiles. Friendly units with blocked "line of sight" cannot be hit by attacks from enemy units (they may still be targeted for attacks, they will just not take damage if the shield is in the way). 
+
+Cannon: cannot move, face in a direction, and attack in a turn. It must choose one of those 3 options. Can only shoot in the direction it is facing and in non diagonal directions. Can shoot across the entire board. Takes 2 hits to kill. Shoot aiming straight down and hit everything in the row for 1 damage, including your own units
+
+Engineer: Comes with the purchase of a cannon. Cannot be bought or placed for any other reason. he has the "Throw net" ability. This ability has a 2 tile range. A unit ensnared in a net cannot move their following turn, but may still turn and attack any nearby units. Also allows for a cannon to both move and turn in a turn (still cannot attack the same turn it moves). 
+
+
+Any attack that takes place behind a target will not count as an attack for the turn, but will still inflict damage 
+
+
+Strategy Tips:
+Never let yourself get flanked
+Control the center of the board
+Take as much space as you can. The more space your units have to move, the more options you have while playing, and vise versa.
+Cannons are great at zoning off areas of the board from play
+Keep in mind your weak side and strong side. If your opponent has more firepower on one side of the board, they will most likely use that to leverage an advantage and attack. 
+Dont let your opponent pick off pieces for free, and when possible, trade your units for higher value targets. (use cost of units for a good gauge of whether a trade is worth it for you). 
+Pressure the edges. Having even just one unit pressing along the edge can cause your opponent to have to divert attention to deal with that unit. Spread your opponents defenses thin. 
+Patients is key. 3 units must survive the march all the way down the board, even if your attack is successful, will you have three men alive to capture the flag?
+Cause imbalance. If you find yourself in a losing position, it will only continue to get worse. This is a game with no "comeback" mechanics or safety in dice rolls and random chance. Its time to get creative, and maybe even fight aggressively. Doing something your opponent wasnt expecting may be the thing that digs you out of a losing hole, or simply trading units until neither side has enough to press an attacking advantage. 
+Archers are an oppressive force on the board, and their placement is key. Keep in mind their blind spots when positioning them. 
+Shields are the only way to provide your units cover, use them effectively whenever possible. 
+
+
+Piece Count:
+
+8 Scouts
+6 Swordsmen
+4 Archers
+4 Shieldsmen
+2 Cavalry + Knights
+2 Cannons + Engineers
+4 Damage Counters
+
+
+
+Fun strats:
+
+Cannon Zoning:
+
+(very passive beginning that stabilizes the longer the game goes)
+
+Start: purchase a shield and 2 scouts. 
+
+During the first three turns, save to purchase a cannon to immediately place behind the shield unit. Use your two scouts to hold the line to prevent you from being overwhelmed early. Play defensively. Position your cannon to a side of the board, creating a split in the board, and creating two fronts on which you must fight with devastating damage dealt to anyone who attempts to cross over your cannons line of sight. Following turns will be vital. Your opponent will most likely clamor to take lots of space and cramp your position, so learning to make use of limited choices and options, and finding the perfect moments to sacrifice your units for a better position in the long term is crucial. 
+
+
+Double Archers:
+
+(Patient but aggressive)
+
+Start: Purchase 2 archers for 5 a piece
+First turn purchase either 3 scouts or 1 swordsmen to escort your archers and act as a threat to hold the line in front of them. Surge forward and strategically take space each time your opponent retreats, keeping your archers central in the board and slowly suffocate your opponent into lacking any space to move pieces. Keep archers slightly spaced to cover blind spots and pay special attention to never allow yourself to be flanked by opposing troops. Deliberate advances will win the game easily, advance to quickly, and everything will fall apart in the blink of an eye. 
+
+
+Fuck it we balls:
+
+(Recklessness' best friend)
+
+Start: Purchase large amounts of smaller units such as scouts and swordsmen
+
+This game plan is simply overwhelm. It can be surprisingly effective if you manage your sacrifices well. You will loose troops, the key is to take out your opponents higher value troops, even if that means yours dies in the process. The most important piece to the puzzle is the swordsmen and knights. Having 2 hitpoints, they can be the key to taking out pesky archers who can pick off all of your weak units at a comfortable range. Using them effectively is vital to winning through using mass hordes. 
+
+
+
+
+
+
+
+
+
+Possible addition:
+
+Necromancer - 18pts - may ressurect 1 dead unit per turn as long as you repay its costs. (Unsure due to liking the added caution and stress/severity of having each units death be permanent)
+
+Scout repurchase rule - If all units have been purchases, and 1 to 2 scouts on your field have died, you may move them and only them back to your hand to repurchase. It may only be scout troops, only when all of troops have been purchased, and a maximum of 2 every turn. (prevents possible stalemates, and gives you things to buy even if the game continues. Still dislike the circumvention of permanent death rule.)
+
+
+
+
+
+
+Thoughts:
+
+Susanna:
+
+Mikayla:
+
+Krys:
+
+Tyler:
+
+Maybe Mr.Mike:
+
+Any other human who exists:
+￼
