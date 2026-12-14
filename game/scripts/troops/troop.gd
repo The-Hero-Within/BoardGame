@@ -1,9 +1,7 @@
 class_name Troop
 extends RefCounted
 
-## Shared facts for every piece. Each troop has its own file that fills these in.
-const ID := ""
-
+## Shared facts for every piece. Each troop file sets its own id.
 var id := ""
 var display_name := ""
 var cost := 0

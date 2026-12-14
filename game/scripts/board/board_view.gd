@@ -44,8 +44,8 @@ func look_from(player: Placement.Player) -> void:
 	seat = player
 	var look := BoardMetrics.board_center() + Vector3(0, 0.02, 0)
 	var side := -1.0 if player == Placement.Player.WHITE else 1.0
-	camera.position = look + Vector3(0.0, 4.35, side * 4.15)
-	camera.look_at(look, Vector3.UP)
+	var position := look + Vector3(0.0, 4.35, side * 4.15)
+	camera.look_at_from_position(position, look, Vector3.UP)
 
 func show_legal(cells: Array[Vector2i]) -> void:
 	var legal := {}
